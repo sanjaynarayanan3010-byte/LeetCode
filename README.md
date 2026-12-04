@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0443-string-compression) |
 | [0942-di-string-match](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0942-di-string-match) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3813-vowel-consonant-score](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3813-vowel-consonant-score) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3913-sort-vowels-by-frequency](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3913-sort-vowels-by-frequency) |
 | [3926-count-valid-word-occurrences](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3926-count-valid-word-occurrences) |
 ## Simulation
