@@ -3,9 +3,7 @@ public:
     bool dfs(const string& s, const string& sub, unordered_map<char, unordered_set<char>>& mp, int subindex, int sindex) {
         if(subindex == -1) return 1;
         if(sindex == -1) return 0;
-        if(mp[sub[subindex]].find(s[sindex]) != mp[sub[subindex]].end() || s[sindex] == sub[subindex]) {
-            return dfs(s, sub, mp, subindex - 1, sindex-1);
-        }
+        if(mp[sub[subindex]].find(s[sindex]) != mp[sub[subindex]].end() || s[sindex] == sub[subindex]) return dfs(s, sub, mp, subindex - 1, sindex-1);
         return 0;
     }
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
