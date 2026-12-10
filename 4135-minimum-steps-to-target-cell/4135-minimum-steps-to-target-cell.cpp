@@ -38,7 +38,6 @@ public:
         }
         while(!q.empty()){
             auto [d, row, col] = q.top();
-            cout << grid[row][col] << " ";
             q.pop();
 
             if(row == target[0] && col == target[1]) return d;
