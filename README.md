@@ -723,4 +723,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
