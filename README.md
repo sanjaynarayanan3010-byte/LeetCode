@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2032-two-out-of-three](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2032-two-out-of-three) |
+| [2262-total-appeal-of-a-string](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2747-count-zero-request-servers) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2063-vowels-of-all-substrings](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2788-split-strings-by-separator](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2788-split-strings-by-separator) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2063-vowels-of-all-substrings](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3665-twisted-mirror-path-count](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/3665-twisted-mirror-path-count) |
