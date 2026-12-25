@@ -7,11 +7,6 @@ public:
             if(presses == 1) return 3;
             else return 4;
         }
-        if(n == 3) {
-            if(presses == 1) return 4;
-            if(presses == 2) return 7;
-            else return 8;
-        }
         if(presses == 1) return 4;
         if(presses == 2) return 7;
         else return 8;
