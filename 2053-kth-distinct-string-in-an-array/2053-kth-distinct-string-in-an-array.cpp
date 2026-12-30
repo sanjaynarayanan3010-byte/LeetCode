@@ -4,10 +4,10 @@ public:
         int N = arr.size();
         unordered_map<string, int> mp;
 
-        for(string s : arr) mp[s]++;
+        for(string const& s : arr) mp[s]++;
 
         int dc = 0;
-        for(string s : arr) {
+        for(string const& s : arr) {
             if(mp[s] == 1) dc++;
             if(dc == k) return s;
         }
