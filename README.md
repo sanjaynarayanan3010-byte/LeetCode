@@ -544,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -772,4 +773,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0178-rank-scores) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sanjaynarayanan3010-byte/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
